@@ -11,9 +11,8 @@ Busco evoluir constantemente, desenvolver projetos práticos e transformar conhe
 🚀 Tecnologias e ferramentas
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,git,github,mysql,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,spring,docker,idea,mysql,azure,aws,git,github" />
 </div>
-
 📚 Atualmente estudando
 
 * ☕ Java e lógica de programação
