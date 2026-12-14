@@ -20,16 +20,7 @@ Busco evoluir constantemente, desenvolver projetos práticos e transformar conhe
 * 🗄️ Banco de Dados e SQL
 * ⚙️ Desenvolvimento Back-end
 
-📊 Estatísticas do GitHub
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=guifontes0902-maker&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guifontes0902-maker&layout=compact&theme=tokyonight"/>
-
-</div>
-⸻
 
 🎯 Objetivo
 
